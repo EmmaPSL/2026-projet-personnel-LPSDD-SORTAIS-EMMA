@@ -1,0 +1,320 @@
+Conlang Database Codebook
+Author: Emma Sortais
+
+Project: Phonetic Patterns in Constructed Languages and Fictional Peoples' Narrative Archetypes
+
+
+--------------------------------------------------
+1. DATASET DESCRIPTION
+--------------------------------------------------
+
+This dataset contains manually collected information about constructed
+languages, or conlangs, used in fictional universes.
+Each row corresponds to one constructed language.
+
+The dataset includes information about the language, the fictional people,
+the fictional universe, the medium in which the language appears, the
+language creator when available, phonetic features of the language, and
+narrative classifications of the associated people.
+
+
+--------------------------------------------------
+2. DATA COLLECTION
+--------------------------------------------------
+
+The database was created manually from online sources about fictional
+languages, constructed languages, and fictional peoples.
+
+To select the languages included in the dataset, I used several websites
+listing fictional and artistic constructed languages, as well as specialized 
+resources about specific fictional universes. I also navigated through 
+websites related to well-known language creators, such as J. R. R. Tolkien 
+and David J. Peterson, when relevant.
+
+I only kept languages that were associated with, or spoken by, a fictional 
+people, because the project requires information about both the language 
+and the group connected to it.
+
+The main sources used include:
+
+- Wikipedia, "Fictional language"
+- Wikipedia, "Elvish languages"
+- Wikipedia, "Languages of Middle-earth"
+- Tolkien Gateway
+- US Language Services, "Conlangs: Languages Invented for Television and Film"
+- Kwintessential, "Languages Made for Film"
+- David J. Peterson's website, "artoflanguageinvention"
+- Other online resources on specific conlangs and fictional universes
+
+For each language, I collected information about the language itself, the
+fictional people associated with it, its fictional universe, its medium,
+its creator when available, its phonological inventory, and the sources
+used.
+
+
+--------------------------------------------------
+3. INCLUSION CRITERIA
+--------------------------------------------------
+
+A language was included in the database if it met the following criteria:
+
+1. It is a constructed or fictional language.
+2. It appears in a fictional or artistic universe, such as a book, film,
+   series, video game, or other fictional work.
+3. It is associated with a specific fictional people, species, culture,
+   or group.
+4. There was enough available information to classify at least some of
+   its phonetic features or narrative categories.
+
+Languages were excluded if they were not clearly associated with a
+fictional people, or if there was not enough information available to
+code their phonological inventory or narrative role.
+
+
+--------------------------------------------------
+4. UNIT OF ANALYSIS
+--------------------------------------------------
+
+Each row in the database represents one constructed language.
+
+In some cases, a language may be associated with several groups, or a
+fictional people may speak several related languages. In these cases,
+the language was coded according to the main fictional group most commonly
+associated with it in the source material.
+
+
+--------------------------------------------------
+5. VARIABLES
+--------------------------------------------------
+
+Column                          Description
+
+Language                        Name of the constructed language.
+
+
+People                          Name of the fictional people, species, culture,
+                                or group associated with the language.
+
+
+Universe                        Name of the fictional universe or franchise in
+                                which the language appears.
+
+
+Medium                          Type of fictional work in which the language
+                                appears.
+                                Possible values include: Book, Film, Series,
+                                Video game, Mixed media.
+
+Creator                         Name of the creator of the language, when
+                                available.
+                                If the creator was unknown or unclear, the value
+                                was left blank or coded as Unknown.
+
+
+--------------------------------------------------
+6. PHONETIC VARIABLES
+--------------------------------------------------
+
+The phonetic variables describe the phonological inventory of each
+constructed language. They were collected from available phonological
+descriptions, IPA charts, linguistic descriptions, fan resources, and
+specialist resources.
+
+Column                          Description
+
+Consonants                      Total number of consonant phonemes in the
+                                language.
+
+Vowels                          Total number of vowel phonemes in the language.
+
+                                Only vowels with a clear difference in vowel
+                                quality were counted separately. For example,
+                                vowels such as /i/ and /ɪ/, rounded and
+                                unrounded vowels such as /u/ and /y/, or central
+                                vowels such as /ə/ and /ɨ/ were counted as
+                                distinct vowels.
+
+                                Vowel length and nasalization were not counted
+                                as separate vowels. For example, /a/ and /aː/
+                                were not counted as two different vowels. This
+                                decision was made because counting length or
+                                nasalization as separate vowels could make
+                                languages with long or nasal vowels appear
+                                automatically more complex, even when their main
+                                vowel quality inventory is not larger.
+
+Plosive                         Number of plosive consonants in the consonant
+                                inventory.
+                                Examples: /p/, /b/, /t/, /d/, /k/, /g/, /q/.
+
+Affricate                       Number of affricate consonants in the consonant
+                                inventory.
+                                Examples: /t͡ʃ/, /d͡ʒ/, /t͡s/, /d͡z/.
+
+Fricative                       Number of fricative consonants in the consonant
+                                inventory.
+                                Examples: /f/, /v/, /s/, /z/, /ʃ/, /ʒ/, /x/,
+                                /h/.
+
+Nasal                           Number of nasal consonants in the consonant
+                                inventory.
+                                Examples: /m/, /n/, /ŋ/.
+
+Trill                           Number of trill consonants in the consonant
+                                inventory.
+                                Examples: /r/, /ʀ/.
+
+Approximant                     Number of approximant consonants in the
+                                consonant inventory.
+                                Examples: /l/, /j/, /w/, /ɹ/.
+
+Glottal consonants              Number of glottal consonants in the consonant
+                                inventory.
+                                Examples: /h/, /ʔ/.
+
+Diphthongs                      Number of diphthongs in the vowel system.
+                                Diphthongs were counted separately from simple
+                                vowels when they were listed as part of the
+                                language's phonological system.
+
+
+--------------------------------------------------
+7. NARRATIVE VARIABLES
+--------------------------------------------------
+
+The narrative variables describe the fictional people associated with
+each conlang.
+
+These categories are interpretative, because fictional peoples are often
+complex and may be represented differently depending on the story, period,
+or source. To make the classification more transparent, an explanation
+column was added to justify each choice.
+
+The simple and complex morality as well as the people's features were manually decided
+using sources, personal knowledge or discussion with external people. 
+
+Column                          Description
+
+Morality_simple                 Simplified moral classification of the fictional
+                                people.
+
+                                Possible values:
+                                - Benevolent
+                                - Threatening
+
+                                Benevolent refers to peoples generally
+                                represented as positive, peaceful, allied,
+                                admirable, or non-threatening in their fictional
+                                universe.
+
+                                Threatening refers to peoples generally
+                                represented as hostile, dangerous, antagonistic,
+                                violent, or frightening.
+
+                                This variable is simplified and does not capture
+                                all moral complexity. It is mainly used to
+                                compare broad tendencies.
+
+Morality_complex                More detailed moral classification of the
+                                fictional people.
+
+                                Possible values:
+                                - Benevolent
+                                - Threatening
+                                - Ambiguous
+
+                                Ambiguous refers to peoples who cannot be clearly
+                                classified as benevolent or threatening, either
+                                because their role changes across the story or
+                                because they include both positive and negative
+                                traits.
+
+Features / Archetypes           Narrative categories associated with the
+                                fictional people. A people may be associated
+                                with more than one category.
+
+                                Possible values include:
+                                - Warrior
+                                - Threatening
+                                - Natural
+                                - Sacred
+                                - Comic
+
+Warrior                         Used for peoples strongly associated with war,
+                                combat, conquest, or martial values.
+
+Threatening                     Used for peoples associated with danger, fear,
+                                hostility, darkness, monstrosity, or antagonism.
+
+Natural                         Used for peoples associated with nature, ecology,
+                                forests, animals, harmony with the environment,
+                                or non-industrial ways of life.
+
+Sacred                          Used for peoples associated with spirituality,
+                                religion, mysticism, ancient wisdom, divine
+                                power, ritual, or sacred authority.
+
+Comic                           Used for peoples or groups whose fictional role
+                                is mainly humorous, absurd, playful, or parodic.
+
+Explanation / Justification     Short explanation of the narrative classification.
+
+                                This column explains why a fictional people was
+                                classified as benevolent, threatening,
+                                ambiguous, warrior, natural, sacred, or comic.
+                                The goal is to make the coding decisions more
+                                transparent and reproducible.
+
+				The justification was re-written by an artificial 
+				intelligence model (GPT-4). Using the source, the 
+				classification made and the explanation given,
+				it had to sum everything up. 
+				
+
+Sources of justification        The source of the information used to create a 
+                                justification               
+
+
+--------------------------------------------------
+8. CODING DECISIONS
+--------------------------------------------------
+
+Some coding choices were necessary to make the database consistent.
+
+First, the narrative classification was based on the general
+representation of the fictional people in the source material, not on
+every individual character belonging to that group.
+
+Second, when a people could belong to several archetypes, multiple features
+were assigned. For example, a group could be both Warrior and Sacred.
+
+Third, when the available phonological information differed slightly
+between sources, I used the clearest or most professional
+description available and recorded the source used.
+
+
+--------------------------------------------------
+9. LIMITATIONS
+--------------------------------------------------
+
+This database has several limitations.
+
+First, the corpus is relatively small and depends on the availability of
+online phonological descriptions.
+
+Second, the classification of fictional peoples into moral and narrative
+categories is partly interpretative.
+
+Third, the phonological descriptions of fictional languages may vary
+between sources, especially for languages that are not fully developed or
+that appear only briefly in the original work.
+
+Fourth, some conlangs have much richer documentation than others. This may
+influence the level of phonetic detail available for each language. 
+
+Fifth, some conlangs only have fan-made documentation on forums.
+
+Finally, the analysis is exploratory. The goal is not to prove that
+certain sounds have fixed meanings, but to test whether there are
+observable tendencies between phonetic patterns and narrative archetypes
+in a small corpus of fictional conlangs.
